@@ -543,7 +543,7 @@ export default function EveryCrewMini() {
               <ArrowLeftIcon className="w-5 h-5 text-gray-700" />
             </button>
             <div className="flex-1">
-              <div className="text-base font-bold text-gray-900">마이</div>
+              <div className="text-base font-bold text-gray-900">마이 페이지</div>
             </div>
           </div>
         </header>
@@ -1230,7 +1230,7 @@ export default function EveryCrewMini() {
             aria-label="open-my"
           >
             <UserIcon className="w-4 h-4 text-gray-400" />
-            <div className="font-medium text-[10px] text-gray-600">마이</div>
+            <div className="font-medium text-[10px] text-gray-600">마이 페이지</div>
           </button>
         </div>
       </nav>
